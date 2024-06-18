@@ -30,4 +30,14 @@ Já aqui, temos o print da tela de descrição no protótipo do flutter:
 
 ![image](https://github.com/rafaelhorocha/Aplicativo-SP-Ocean-470/assets/150965361/58390719-2cda-44a0-b937-e980d7eb71e9)
 
+# Vídeo de navegação das telas na aplicação do flutter
+
+Aqui temos o vídeo demonstrando a navegação das telas, ao clicar em um dos botões de atividades, redirecionando para a tela de descrição da respectiva atividade selecionada:
+
+https://github.com/rafaelhorocha/Aplicativo-SP-Ocean-470/assets/150965361/35e30b69-595b-4557-bf21-21449e5ca376
+
+
+
+
+
 
